@@ -15,14 +15,12 @@ Our approach combines experienced manual security research with AI-assisted anal
 ## Our Services
 
 - **Smart Contract Audits** — Comprehensive security reviews to identify vulnerabilities before deployment.
-- **Security Research** — In-depth analysis of protocol logic, economic mechanisms, and potential attack vectors.
 - **Smart Contract Development** — Secure and reliable implementation of Web3 applications and DeFi systems.
 
 ## Get in Touch
 
 - **Website:** https://panda-security.xyz
-- **GitHub:** https://github.com/coffiasd
-- **Telegram:** [@coffiasd](https://t.me/coffiasd)
-- **X:** [@coffiasse](https://x.com/coffiasse)
+- **Telegram:** [@0xPandaSecurity](https://t.me/coffiasd)
+- **X:** [@0xPandaSecurity](https://x.com/0xPandaSecurity)
 
 **PandaSecurity — Building a More Secure Web3.**
